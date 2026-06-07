@@ -1,0 +1,15 @@
+node:internal/url:818
+      href = bindingUrl.parse(input, base, true);
+                        ^
+
+TypeError: Invalid URL
+    at new URL (node:internal/url:818:25)
+    at file:///C:/Users/METRO/Desktop/app/dist/boot.js:56900:3
+    at ModuleJob.run (node:internal/modules/esm/module_job:271:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:578:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:116:5) {
+  code: 'ERR_INVALID_URL',
+  input: 'http://localhost:8080 /api/.well-known/jwks.json'
+}
+
+Node.js v22.14.0
